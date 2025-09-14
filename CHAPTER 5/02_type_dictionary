@@ -1,0 +1,36 @@
+# 1.
+# my_dict.clear()
+
+# 2.
+# new_dict = my_dict.copy()
+
+# 3.
+# keys = ['a', 'b', 'c']
+# new_dict.fromkeys(keys, 0)
+
+# 4.
+# value = my_dict.get('key', 'default_value')
+
+# 5. 
+# item = my_dict.items()
+
+# 6. 
+# keys = my_dict.keys()
+
+# 7. 
+# value = my_dict.pop('key', 'default_value') #IPMORTANT**
+
+# 8. 
+# item = my_dict.popitem() #IPMORTANT**
+
+# 9. 
+# value = my_dict.setdefault('key', 'default_value')
+
+# 10. 
+# my_dict.update({'key': 'new_value'})
+
+# 11.
+# value = my_dict.values()
+
+
+
